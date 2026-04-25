@@ -1,0 +1,58 @@
+[
+  {
+    "id": "tap-clash",
+    "title": "Tap Clash",
+    "description": "How fast can you tap? A rhythmic challenge for the nimble-fingered.",
+    "iframeUrl": "/games/tap-clash.html",
+    "thumbnail": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=800&auto=format&fit=crop",
+    "category": "Classic"
+  },
+  {
+    "id": "void-runner",
+    "title": "Void Runner",
+    "description": "Dash through the vacuum of space. Dodge obstacles and set new records.",
+    "iframeUrl": "/games/void-runner.html",
+    "thumbnail": "https://images.unsplash.com/photo-1614850523296-d8c1af93d400?q=80&w=800&auto=format&fit=crop",
+    "category": "Action"
+  },
+  {
+    "id": "2048",
+    "title": "2048",
+    "description": "The classic numbers puzzle game. Join the tiles to get to 2048!",
+    "iframeUrl": "https://play2048.co/",
+    "thumbnail": "https://images.unsplash.com/photo-1628155930542-3c7a64e2c833?q=80&w=800&auto=format&fit=crop",
+    "category": "Puzzle"
+  },
+  {
+    "id": "hero-tower",
+    "title": "Hero Tower",
+    "description": "Climb the tower, defeat enemies and save the princess in this tactical RPG.",
+    "iframeUrl": "https://game.h5game.com/tower-defense",
+    "thumbnail": "https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=800&auto=format&fit=crop",
+    "category": "Action"
+  },
+  {
+    "id": "crossy-road",
+    "title": "Crossy Road",
+    "description": "Why did the chicken cross the road? Find out in this endless hopper.",
+    "iframeUrl": "https://crossyroad.io/",
+    "thumbnail": "https://images.unsplash.com/photo-1528101766215-46c9361a0cd2?q=80&w=800&auto=format&fit=crop",
+    "category": "Action"
+  },
+  {
+    "id": "minesweeper",
+    "title": "Minesweeper",
+    "description": "The classic game of logic and deduction. Clear the board without clicking a mine.",
+    "iframeUrl": "https://minesweeper.online/game/1",
+    "thumbnail": "https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?q=80&w=800&auto=format&fit=crop",
+    "category": "Puzzle"
+  },
+  {
+    "id": "slope",
+    "title": "Slope",
+    "description": "Drive your ball down a steep slope in this fast-paced arcade game.",
+    "iframeUrl": "https://slope-game.github.io/",
+    "thumbnail": "https://images.unsplash.com/photo-1614850523459-c2f4c699c52e?q=80&w=800&auto=format&fit=crop",
+    "category": "Driving"
+  }
+]

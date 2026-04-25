@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Void Runner</title>
+    <style>
+        body { background: #050508; color: #fff; font-family: sans-serif; overflow: hidden; margin: 0; }
+        canvas { display: block; }
+        #overlay { position: absolute; top: 20px; left: 20px; font-weight: bold; font-family: monospace; }
+    </style>
+</head>
+<body>
+    <div id="overlay">SCORE: <span id="score">0</span></div>
+    <canvas id="game"></canvas>
+    <script>
+        const canvas = document.getElementById('game');
+        const ctx = canvas.getContext('2d');
+        const scoreEl = document.getElementById('score');
+        
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+
+        let score = 0;
+        let player = { x: 50, y: canvas.height/2, w: 20, h: 20, vy: 0 };
+        let obstacles = [];
+        let frame = 0;
+
+        function update() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            
+            player.vy += 0.5;
+            player.y += player.vy;
+            if (player.y > canvas.height - player.h) {
+                player.y = canvas.height - player.h;
+                player.vy = 0;
+            }
+
+            if (frame % 60 === 0) {
+                obstacles.push({ x: canvas.width, y: canvas.height - 40, w: 20, h: 40 });
+            }
+
+            ctx.fillStyle = '#06b6d4';
+            ctx.fillRect(player.x, player.y, player.w, player.h);
+
+            ctx.fillStyle = '#f43f5e';
+            obstacles.forEach((o, i) => {
+                o.x -= 5;
+                ctx.fillRect(o.x, o.y, o.w, o.h);
+                
+                if (o.x < player.x + player.w && o.x + o.w > player.x && o.y < player.y + player.h) {
+                    score = 0;
+                    obstacles = [];
+                }
+                if (o.x < -20) {
+                    obstacles.splice(i, 1);
+                    score++;
+                }
+            });
+
+            scoreEl.innerText = score;
+            frame++;
+            requestAnimationFrame(update);
+        }
+
+        window.addEventListener('keydown', () => { if(player.y >= canvas.height - player.h) player.vy = -12; });
+        update();
+    </script>
+</body>
+</html>
